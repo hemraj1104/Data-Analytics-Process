@@ -22,7 +22,7 @@
 <details>
 <summary><strong>1️⃣ Hiring Analytics</strong></summary>
 
-📄 **PDF:** https://drive.google.com/file/d/1oqV9qKnR9isX3b8Zp4wTG-y7XPXX-exZ/view?usp=sharing 
+📄 **PDF:** https://drive.google.com/file/d/1oqV9qKnR9isX3b8Zp4wTG-y7XPXX-exZ/view?usp=sharing    
 🔎 Insights into hiring trends, missing data, gender distribution, and salary variations.
 
 </details>
@@ -32,7 +32,7 @@
 <details>
 <summary><strong>2️⃣ Bank Loan Case Study</strong></summary>
 
-📄 **PDF:** https://drive.google.com/file/d/1xV_ZpkB19pMwF-gbhY3HsbYDIgU6eoc2/view?usp=sharing 
+📄 **PDF:** https://drive.google.com/file/d/1xV_ZpkB19pMwF-gbhY3HsbYDIgU6eoc2/view?usp=sharing         
 🏦 Loan approval prediction, risk segmentation, and financial decision analytics.
 
 </details>
@@ -42,7 +42,7 @@
 <details>
 <summary><strong>3️⃣ IMDB Movie Data Analysis</strong></summary>
 
-📄 **PDF:** https://drive.google.com/file/d/14iSkwEcdKwStQqdvVO8sfzQ-YArEEHMz/view?usp=sharing  
+📄 **PDF:** https://drive.google.com/file/d/14iSkwEcdKwStQqdvVO8sfzQ-YArEEHMz/view?usp=sharing     
 🎬 Genre performance, audience behavior, and rating correlations.
 
 </details>
@@ -52,7 +52,7 @@
 <details>
 <summary><strong>4️⃣ Instagram User Analytics</strong></summary>
 
-📄 **PDF:** https://drive.google.com/file/d/14iSkwEcdKwStQqdvVO8sfzQ-YArEEHMz/view?usp=sharing  
+📄 **PDF:** https://drive.google.com/file/d/1g2Qp55lNY6CSdvEMWne9uwCTeucwdH81/view?usp=sharing     
 📱 Engagement patterns, follower growth, and post performance insights.
 
 </details>
@@ -62,7 +62,7 @@
 <details>
 <summary><strong>5️⃣ E-commerce Sales Dashboard</strong></summary>
 
-📄 **PDF:** https://drive.google.com/file/d/14iSkwEcdKwStQqdvVO8sfzQ-YArEEHMz/view?usp=sharing
+📄 **PDF:** https://drive.google.com/file/d/1wJ1S3j-JUdZlCxfILeNFdNsYOT87-FcD/view?usp=sharing   
 🛒 Revenue trends, customer segmentation, and product-level performance.
 
 </details>
@@ -82,7 +82,7 @@
 <details>
 <summary><strong>7️⃣ Retail Customer Insights</strong></summary>
 
-📄 **PDF:**  https://drive.google.com/file/d/14iSkwEcdKwStQqdvVO8sfzQ-YArEEHMz/view?usp=sharing
+📄 **PDF:**  https://drive.google.com/file/d/1VlWLlkUCcNOdOGBbmpRJLB4Yxyr16SC8/view?usp=sharing   
 🏪 Seasonal buying patterns, retention factors, and consumer trends.
 
 </details>
@@ -92,7 +92,7 @@
 <details>
 <summary><strong>8️⃣ Car Features Impact Study</strong></summary>
 
-📄 **PDF:** https://drive.google.com/file/d/18DrnMn47vWkp0b1mot7nxWzIrsgfiOy2/view?usp=sharing 
+📄 **PDF:** https://drive.google.com/file/d/18DrnMn47vWkp0b1mot7nxWzIrsgfiOy2/view?usp=sharing    
 🚗 How car features affect price using correlation and regression analysis.
 
 </details>
